@@ -10,4 +10,3 @@ EliteInn, a hotel booking system with Stripe payments and notifications, built w
 
 Open to freelance projects and collaborations.
 Reach me at nosherwaannn@gmail.com
-LinkedIn: linkedin.com/in/muhammadnosherwan
