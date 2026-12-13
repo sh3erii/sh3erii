@@ -1,16 +1,13 @@
-## Hi there 👋
+Muhammad Nosherwan
 
-<!--
-**sh3erii/sh3erii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Associate Software Engineer at DevWright. Building web apps, APIs and AI tools.
 
-Here are some ideas to get you started:
+I work with Python, FastAPI, React.js and Node.js, across backend services, web scraping, automation and AI powered workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Featured work:
+ConMat, a construction material wholesale and retail marketplace, built as my BSIT final year project. My contribution focused on the backend payment, bidding, admin and notification modules.
+EliteInn, a hotel booking system with Stripe payments and notifications, built with React.js, Node.js, Express.js and MySQL.
+
+Open to freelance projects and collaborations.
+Reach me at nosherwaannn@gmail.com
+LinkedIn: linkedin.com/in/muhammadnosherwan
